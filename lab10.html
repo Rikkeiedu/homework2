@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  <head>
+  <meta charset="UTF-8" />
+  <title>Chi tiết hóa đơn mua hàng</title>
+</head>
+<body>
+
+  <h1>Chi tiết Hóa đơn Mua hàng</h1>
+
+  <table>
+    <caption>Hóa đơn điện tử #HD-20260310</caption>
+
+    <thead>
+      <tr>
+        <th>Tên sản phẩm</th>
+        <th>Chi tiết</th>
+        <th>Đơn giá</th>
+        <th>Thành tiền</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Áo thun Lập trình viên</td>
+        <td>
+          <ul>
+            <li>Màu sắc: Đen</li>
+            <li>Kích cỡ: XL</li>
+            <li>Chất liệu: Cotton 100%</li>
+          </ul>
+        </td>
+        <td>250.000đ</td>
+        <td>250.000đ</td>
+      </tr>
+
+      <tr>
+        <td>Bàn phím cơ bản</td>
+        <td>
+          <ul>
+            <li>Switch: Red</li>
+            <li>Layout: TKL</li>
+          </ul>
+        </td>
+        <td>800.000đ</td>
+        <td>800.000đ</td>
+      </tr>
+
+      <tr>
+        <td colspan="4" align="center">
+          <strong>Tổng tiền thanh toán: 1.050.000đ</strong>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr>
+
+  <h1>Đánh giá trải nghiệm mua hàng</h1>
+
+  <form>
+    <fieldset>
+      <legend>Phản hồi của bạn</legend>
+
+      <label for="rating">Mức độ hài lòng:</label>
+      <select id="rating" name="rating">
+        <option>-- Vui lòng chọn số sao --</option>
+        <option>1 sao</option>
+        <option>2 sao</option>
+        <option>3 sao</option>
+        <option>4 sao</option>
+        <option>5 sao</option>
+      </select>
+
+      <br><br>
+
+      <label for="comment">Lời nhận xét chi tiết:</label>
+      <br>
+
+      <textarea
+        id="comment"
+        name="comment"
+        rows="5"
+        cols="60"
+        placeholder="Hãy chia sẻ trải nghiệm của bạn về sản phẩm và dịch vụ..."
+      ></textarea>
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Gửi phản hồi</button>
+  </form>
+
+</body>
+</html>

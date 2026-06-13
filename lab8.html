@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 8</title>
+  </head>
+  <body>
+    <header>
+      <h1>Đăng Ký Sự Kiện Âm Nhạc</h1>
+    </header>
+    <main>
+      <label for="name">Họ Và Tên:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        required
+        placeholder="Nhập họ và tên"
+      />
+      <br /><br />
+      <label for="ticket">Số Lượng Vé:</label>
+      <select name="ticket" id="ticket" required>
+        <option value="">Chọn số vé</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+      <br /><br />
+      <label for="vip-code">Mã Vé Vip Đã Cấp Sẵn:</label>
+      <input
+        type="text"
+        id="vip-code"
+        name="vip-code"
+        placeholder="Nhập mã vé vip"
+      />
+      <br /><br />
+      <label for="voucher">Mã Giảm Giá Nội Bộ:</label>
+      <input
+        type="text"
+        id="voucher"
+        name="voucher"
+        placeholder="Nhập mã giảm giá"
+      />
+      <br /><br />
+      <button>Xác Nhận Đặt Vé</button>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 6</title>
+  </head>
+  <body>
+    <header>
+      <h1>Hồ Sơ Thông Tin Cá Nhân</h1>
+    </header>
+    <main>
+      <br /><br />
+      <fieldset>
+        <legend>Thông Tin Cá Nhân</legend>
+        <lable for="name">Họ Và Tên:</lable>
+        <input type="text" id="name" name="name" placeholder="Nhập họ và tên" />
+        <br /><br />
+        <lable for="date">Ngày Sinh:</lable>
+        <input type="date" />
+      </fieldset>
+      <br />
+      <fieldset>
+        <lable for="email">Email:</lable>
+        <input type="email" id="email" name="email" placeholder="Nhập email" />
+        <br /><br />
+        <lable for="phone">Số Điện Thoại:</lable>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="Nhập số điện thoại"
+        />
+      </fieldset>
+      <br /><br />
+      <label for="note">Ghi Chú Bổ Sung:</label>
+      <br /><br />
+
+      <textarea
+        id="note"
+        name="note"
+        rows="4"
+        cols="50"
+        placeholder="Nhập ghi chú bổ sung"
+      ></textarea>
+      <br /><br />
+      <button type="submit">Lưu Thông Tin</button>
+    </main>
+  </body>
+</html>
